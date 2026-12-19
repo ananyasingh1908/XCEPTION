@@ -1,0 +1,16 @@
+# Core dependencies (CareLoop Distress Detection)
+numpy>=1.24,<3.0
+pydantic>=2.7,<3.0
+pydantic-settings>=2.2,<3.0
+python-dotenv>=1.0,<2.0
+soundfile>=0.12,<1.0
+scipy>=1.11,<2.0
+
+# TFLite inference runtime (install ONE of the following):
+#   pip install -e ".[tflite]"   # ai-edge-litert>=1.0 (recommended on Linux/edge)
+#   pip install -e ".[tf]"       # tensorflow>=2.16 (verified on Windows Python 3.11 with TF 2.19.0)
+
+# Optional extras:
+#   pip install -e ".[mic]"      # sounddevice>=0.4.6 for live mic demo
+#   pip install -e ".[webhook]"  # httpx>=0.27 for HTTP webhook escalation
+#   pip install -e ".[dev]"      # pytest, ruff, mypy
