@@ -13,3 +13,16 @@ build/
 # Logs
 *.log
 npm-debug.log*
+# Python environments and generated files
+**/.venv/
+**/venv/
+**/__pycache__/
+**/.pytest_cache/
+**/.mypy_cache/
+**/.ruff_cache/
+**/*.py[cod]
+**/*.egg-info/
+**/build/
+
+# Keep example environment templates
+!**/.env.example

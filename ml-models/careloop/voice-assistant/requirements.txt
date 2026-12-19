@@ -1,0 +1,16 @@
+# Core dependencies (Module D — standalone reminder engine, conversation mock mode, contracts)
+pydantic>=2.7,<3.0
+pydantic-settings>=2.2,<3.0
+python-dotenv>=1.0,<2.0
+
+# Optional: LiveKit + Sarvam AI + LLM live voice mode
+# Install via: pip install -e ".[livekit]"
+# livekit-agents>=1.0
+# livekit-plugins-sarvam>=1.0
+# livekit-plugins-openai>=1.0
+# livekit-plugins-silero>=1.0
+
+# Development / testing
+# Install via: pip install -e ".[dev]"
+# pytest>=8.0
+# pytest-asyncio>=0.23
